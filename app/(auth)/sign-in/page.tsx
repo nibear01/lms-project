@@ -1,7 +1,18 @@
-import React from "react";
+'use client';
 
-const page = () => {
-  return <div>sign-in</div>;
-};
+import AuthForm from "@/components/AuthForm";
+import { signInSchema } from "@/lib/validation";
+
+const page = () => (
+  <AuthForm
+    type="SIGN_IN"
+    schema={signInSchema}
+    defaultValues={{
+      email: "",
+      password: "",
+    }}
+    onSubmit={() => {}}
+  />
+);
 
 export default page;
